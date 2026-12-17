@@ -40,9 +40,8 @@
   </select></div>
   <div class="field"><label>direction</label><select id="dir">
     <option value="forward">forward</option><option value="backward">backward</option></select></div>
-  <div class="field"><label>-m bits</label><input id="mbits" size="4" placeholder=""></div>
-  <div class="field"><label>-p prime</label><input id="mprime" size="6" placeholder=""></div>
-  <div class="sp"></div>
+  <div class="field" title="Bit width for modular arithmetic (optional, e.g. 32)"><label>-m bits</label><input id="mbits" size="5" placeholder="e.g. 32"></div>
+  <div class="field" title="Prime modulus for finite-field arithmetic (optional, e.g. 17)"><label>-p prime</label><input id="mprime" size="7" placeholder="e.g. 17"></div><div class="sp"></div>
   <span id="toast"></span>
   <button id="share" class="ghost" title="copy a shareable link (program saved in the URL)">&#128279; Share</button>
   <button id="run">&#9654; Run</button>
